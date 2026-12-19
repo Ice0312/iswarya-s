@@ -114,13 +114,27 @@
 
 ### 🏆 Honors & Awards
 markdown
+- **Victory League** – *December 2024*  
+  *Associated with Wipro*  
+  Received this award for Outstanding Collaboration, Hard Work, and Dedication.
+  
 - **Atlas Awards (Individual)** – *March 2025*  
   *Associated with Wipro*  
   Recognized for outstanding individual performance and excellence in project delivery.
 
-- **Victory League** – *December 2024*  
+  - **Victory League** – *September 2026*  
   *Associated with Wipro*  
-  Received this award for Outstanding Collaboration, Hard Work, and Dedication.
+  Received this award for Outstanding Collaboration in developing and leveraging AI agents to drive automation, improve efficiency and accelerate delivery outcomes.
+ 
+- **Habit Flagbearer** – *March 2026*  
+  *Associated with Wipro*  
+  Received this award for being responsive and doing good job.
+
+  - **Pioneer Award** – *November 2026*  
+  *Associated with Wipro*  
+  Received this award for remarkable achievements and dedication and outstanding performance and commitment are truly appreciated.
+
+
 
 ---
 
