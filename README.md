@@ -20,6 +20,11 @@
 - 📊 Managing defects and collaborating with developers using **Jira** in Agile Scrum environments
 - ⚡ Leveraging **GitHub Copilot** to accelerate automation script development and improve productivity
 - 🌱 Continuously learning and expanding expertise in test automation frameworks and CI/CD pipelines
+- 🤖 Designed and developed **Agentic AI solutions** to automate repetitive development and operational tasks and improve team productivity.
+- 🔍 Developed a **Splunk Investigation Agent** to streamline log analysis and support incident investigations.
+- 🚀 Developed a **Commit & PR Generator Agent** to automate Git commit message generation and pull request summaries, reducing manual effort for developers.
+- 🧠 Designed and implemented **Copilot-based agents** for project-specific use cases and workflow automation.
+- 🤝 Collaborated with internal **GitHub Copilot team members** and project stakeholders to identify opportunities for AI adoption and implement relevant solutions.
 
 ---
 
@@ -27,8 +32,10 @@
 
 | Role | Where | Period |
 | ---- | ----- | ------ |
-| Software Test Engineer | Wipro Technologies (Client: Charles Schwab) | Mar 2022 – Present |
-| B.E. Computer Science | Adhiyamaan College of Engineering, Hosur | 2017 – 2021 |
+| Software Test Engineer | Wipro Technologies | Mar 2022 – Present |
+| B.E(CSE) | Adhiyamaan College of Engineering, Hosur | 2017 – 2021 |
+| HSC | Sri Sharada Vidya Mandir Mat Hr Sec School, Hosur | 2016 – 2027 |
+| SSLC | St. John Bosco Girls Hr Sec School, Hosur | 2014 – 2025 |
 
 ---
 
